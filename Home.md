@@ -1,4 +1,3 @@
-# txtUML wiki
 See the user documentation and installation at http://txtuml.inf.elte.hu
 
 ## Installing developer environment
