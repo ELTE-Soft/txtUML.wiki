@@ -1,4 +1,3 @@
-### Installing developer environment
 As of October 5, 2015
 
 1. Download "Eclipse Modeling Tools" (Eclipse 4.4.2 Luna).
