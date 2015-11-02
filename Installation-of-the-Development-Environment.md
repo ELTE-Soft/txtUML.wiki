@@ -10,7 +10,7 @@ As of November 2, 2015
   * You may need to enable some extra update sites (e.g. because of Xtext)
   * Update and Restart
 1. Install **"Papyrus Moka Model Execution Tool"** (_"Help"_ => _"Install Papyrus Additional Components"_)
-1. In _Window/Preferences/Maven/Discovery/Open catalog_ get
+1. In _"Window/Preferences/Maven/Discovery/Open catalog"_ get
   * **"buildhelper"**
   * **"Tycho Configurator"** 
 1. Import all the plugins of txtUML into the workspace (do not need to be copied inside the workspace)
