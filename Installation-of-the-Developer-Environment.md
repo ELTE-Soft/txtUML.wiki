@@ -10,5 +10,5 @@ As of October 5, 2015
 1. Restart again.
 1. Import all the plugins of txtUML into the workspace (do not need to be copied inside the workspace).
 1. Start a guest Eclipse (''!Debug/Run'' => ''Launch runtime eclipse'').
-1. Import the desired txtUML projects.
+1. Import the desired txtUML projects (e.g. examples).
 1. Run models as Java applications or use the txtUML menu to export them.
