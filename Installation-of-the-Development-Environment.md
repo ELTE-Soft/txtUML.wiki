@@ -11,8 +11,8 @@ As of November 2, 2015
   * Update and Restart
 1. Install **"Papyrus Moka Model Execution Tool"** (_"Help"_ => _"Install Papyrus Additional Components"_)
 1. In _Window/Preferences/Maven/Discovery/Open catalog_ get
-  * **buildhelper**
-  * **Tycho configurator** 
+  * **"buildhelper"**
+  * **"Tycho Configurator"** 
 1. Import all the plugins of txtUML into the workspace (do not need to be copied inside the workspace)
 1. Start a guest Eclipse (_"!Debug/Run"_ => _"Launch runtime eclipse"_)
 1. Import the desired txtUML projects (e.g. examples)
