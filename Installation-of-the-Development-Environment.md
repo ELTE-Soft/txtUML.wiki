@@ -1,6 +1,6 @@
 As of November 2, 2015
 
-1. Download _"Eclipse Modeling Tools"_ (Eclipse 4.4.2 Luna).
+1. Download **"Eclipse Modeling Tools"** (Eclipse 4.4.2 Luna).
     * http://www.eclipse.org/luna/
 1. Install required Eclipse plugins (_"Help"_ => _"Install new software"_)
   * **"m2e - Maven Integration for Eclipse"**
