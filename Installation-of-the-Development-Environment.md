@@ -13,7 +13,7 @@ As of November 2, 2015
 1. In _"Window/Preferences/Maven/Discovery/Open catalog"_ get
   * **"buildhelper"**
   * **"Tycho Configurator"** 
-1. Import all the plugins of txtUML into the workspace (do not need to be copied inside the workspace)
+1. Import all the feature, plugin and test projects of txtUML into the workspace
 1. Start a guest Eclipse (_"!Debug/Run"_ => _"Launch runtime eclipse"_)
 1. Import the desired txtUML projects (e.g. examples)
 1. Run models as Java applications or use the txtUML menu to export them
