@@ -1,7 +1,7 @@
 As of November 2, 2015
 
-1. Download **"Eclipse Modeling Tools"** (Eclipse 4.4.2 Luna).
-    * http://www.eclipse.org/luna/
+1. Download **"Eclipse Modeling Tools"** (Eclipse 4.5 Mars).
+    * http://www.eclipse.org/mars/
 1. Install required Eclipse plugins (_"Help"_ => _"Install new software"_)
   * **"m2e - Maven Integration for Eclipse"**
   * **"Xtext Complete SDK"**
