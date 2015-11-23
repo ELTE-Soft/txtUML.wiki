@@ -1,6 +1,6 @@
-As of November 2, 2015
+As of November 23, 2015
 
-1. Download **"Eclipse Modeling Tools"** (Eclipse 4.5 Mars).
+1. Download **"Eclipse Modeling Tools"** (Eclipse 4.5.1 Mars).
     * http://www.eclipse.org/mars/
 1. Install required Eclipse plugins (_"Help"_ => _"Install new software"_)
   * **"m2e - Maven Integration for Eclipse"**
