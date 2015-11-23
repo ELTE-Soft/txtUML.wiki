@@ -14,6 +14,10 @@ As of November 23, 2015
   * **"buildhelper"**
   * **"Tycho Configurator"** 
 1. Import all the feature, plugin and test projects of txtUML into the workspace
+1. Set Target Platform
+  * Open **"mirrors.target"** _(faster)_ or **"release.target"** _(original)_ in project _"hu.elte.txtuml.target"_
+  * Wait until all defined plugins are loaded
+  * Click **"Set as Target Platform"** at the top right corner of the tab
 1. Start a guest Eclipse (_"!Debug/Run"_ => _"Launch runtime eclipse"_)
 1. Import the desired txtUML projects (e.g. examples)
 1. Run models as Java applications or use the txtUML menu to export them
