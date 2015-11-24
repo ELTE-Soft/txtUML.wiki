@@ -19,6 +19,6 @@ To do a **release build** using original update sites and running unit- and inte
 
     mvn clean verify -P release
 
-**Tests** should reside in
-* _"UnitTests"_ named classes for unit tests (instead of _"AllTests"_)
-* _"IntegrationTests"_ named classes for integration tests
+**Tests** should reside in a class named
+* _"UnitTests"_ for unit tests (instead of _"AllTests"_)
+* _"IntegrationTests"_ for integration tests
