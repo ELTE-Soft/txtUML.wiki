@@ -1,5 +1,5 @@
 ### Creating a Plug-in Project
-* Create a plug-in project in Eclipse the usual way into the _"plugins"_ folder
+* Create a plug-in project in Eclipse the usual way in the _"plugins"_ folder
 * Ensure the manifest contains the same version number as other projects, including the .qualifier suffix
 * Convert the project into a Maven project using the project's context menu _"Configure" -> "Convert to Maven Project"_
 * Edit the generated _"pom.xml"_ as follows
