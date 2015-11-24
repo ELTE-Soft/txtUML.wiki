@@ -50,9 +50,10 @@ where [PROJECT_NAME] and [VERSION_NUMBER] must be replaced according to the actu
 >     </modules>
 
 ### Creating a Test Project
-Test projects should be created as **Plug-in Fragment Projects**
+Test projects should be created as **Plug-in Fragment Projects** under _"tests"_ folder
 and their names must be suffixed with _".tests"_.
-To integrate a test project into a build follow exactly the same steps as described above for a normal project.  
+The test classes should be placed into the same package as the tested classes as it provides access to package-private resources.
+To integrate a test project into a build, follow exactly the same steps as described above for a normal project.  
 After test case classes are written create a test runner class named _"UnitTests"_ which looks like:
 
 >     package [PACKAGE_NAME];
