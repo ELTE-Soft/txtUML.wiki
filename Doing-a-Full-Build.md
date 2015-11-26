@@ -1,6 +1,6 @@
 Our **build system** runs
 * Apache Maven http://maven.apache.org/ _(You must have maven installed on your system. See maven site for details!)_
-* with Tycho http://www.eclipse.org/tycho/
+* with Tycho http://www.eclipse.org/tycho/ (This is installed automatically.)
 
 Our **build related projects** are in the _"releng"_ folder, where
 * _"hu.elte.txtuml.parent"_ is the main maven project which
