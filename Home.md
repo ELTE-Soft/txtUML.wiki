@@ -1,4 +1,5 @@
-This wiki is for txtUML developers.  
+### For Users
+
 See the user documentation and installation at http://txtuml.inf.elte.hu
 
 ### For Developers
