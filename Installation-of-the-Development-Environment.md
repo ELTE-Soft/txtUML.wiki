@@ -13,6 +13,7 @@ As of November 23, 2015
 1. In _"Window/Preferences/Maven/Discovery/Open catalog"_ get
   * **"buildhelper"**
   * **"Tycho Configurator"** 
+1. Install **powermock-osgi** bundle from http://powermock-osgi.googlecode.com/svn/updateSite/1.5.6.0
 1. Import all the feature, plugin and test projects of txtUML into the workspace
 1. Set Target Platform
   * Open **"mirrors.target"** _(faster)_ or **"release.target"** _(original)_ in project _"hu.elte.txtuml.target"_
