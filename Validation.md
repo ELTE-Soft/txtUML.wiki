@@ -10,3 +10,22 @@ Currently validated:
    - The model class can contain types, methods and fields.
    - An inner class must be a vertex (state or pseudostate) or a transition
    - The methods return type and parameters must be basic types or model classes.
+   - Fields must be of basic types
+ - Signal:
+   - Only constructor methods are supported
+     - Every parameter of a constructor must be basic type
+   - Fields must be of basic types
+ - Association:
+   - An association can only have inner classes
+   - Association must have two inner class of type AssociationEnd
+ - Composition:
+   - A composition must have two inner classes, one of type Container and one of an arbitrary AssociationEnd
+ - States:
+   - States can have methods, composite states can also have inner classes, initial states can neither have methods nor inner classes.
+   - The following methods are supported: entry and exit, without parameters, with void return type.
+   - Inner classes of composite states must be vertices or transitions
+ - Transitions:
+   - Transitions can have method declarations.
+   - A method in transitions must be an effect (with void return type) or a guard (with boolean return type), without parameters.
+   - Each transition must have a source and a target.
+   - If a transition is from a normal state it must have a trigger, if it is from initial state or a choice pseudostate it must not have a trigger.
