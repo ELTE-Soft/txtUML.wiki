@@ -1,7 +1,9 @@
 Validation development is currently on the [validation_improvements branch](https://github.com/ELTE-Soft/txtUML/tree/validation-improvements)
 
 Currently validated:
- - General: only private and public modifiers are allowed
+ - General:
+   - Only private and public modifiers are allowed
+   - Genericclasses are not supported
  - Model content: 
    - In the model any type must be one of: ModelClass, Signal or Association
  - ModelClass:
