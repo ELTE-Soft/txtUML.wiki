@@ -3,7 +3,7 @@ Validation development is currently on the [validation_improvements branch](http
 Currently validated:
  - General:
    - Only private and public modifiers are allowed
-   - Genericclasses are not supported
+   - Generic classes are not supported
  - Model content: 
    - In the model any type must be one of: ModelClass, Signal or Association
  - ModelClass:
