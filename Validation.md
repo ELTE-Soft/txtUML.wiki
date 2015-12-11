@@ -21,7 +21,8 @@ Currently validated:
    - States can have methods, composite states can also have inner classes, initial states can neither have methods nor inner classes.
    - The following methods are supported: entry and exit, without parameters, with void return type.
    - Inner classes of composite states must be vertices or transitions
-   - **TODO** Each state must be accessible by transitions.
+   - **TODO** Each (non-initial) state must be accessible by transitions.
+   - **TODO** There can be at most one initial state in a class.
  - Transitions:
    - Transitions can have method declarations.
    - A method in transitions must be an effect (with void return type) or a guard (with boolean return type), without parameters.
