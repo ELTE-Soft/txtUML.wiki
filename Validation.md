@@ -10,7 +10,7 @@ Currently validated:
    - The model class can contain types, methods and fields.
    - An inner class must be a vertex (state or pseudostate) or a transition
    - The methods return type and parameters must be basic types or model classes.
-   - Fields must be of basic types
+   - Fields must be of basic types (including Timer for the moment, including external datatypes in the future)
  - Signal:
    - Only constructor methods are supported. Every parameter of a constructor must be basic type.
    - Fields must be of basic types
