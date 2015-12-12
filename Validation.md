@@ -27,6 +27,7 @@ Currently validated:
    - **TODO** There can be at most one initial state in a class.
  - Transitions:
    - Transitions can have method declarations.
+   - The transition must be declared in the same class as the source and target vertices.
    - A method in transitions must be an effect (with void return type) or a guard (with boolean return type), without parameters.
    - Each transition must have a source and a target.
    - If a transition is from a normal state it must have a trigger, if it is from initial state or a choice pseudostate it must not have a trigger.
