@@ -19,8 +19,10 @@ As of November 23, 2015
   * Open **"mirrors.target"** _(faster)_ or **"release.target"** _(original)_ in project _"hu.elte.txtuml.target"_
   * Wait until all defined plugins are loaded
   * Click **"Set as Target Platform"** at the top right corner of the tab
-1. Click on the _"Debug As"_ or _"Run As"_ toolbar icon and run _"Generate Language Infrastructure (hu.elte.txtuml.xtxtuml)"_ launch configuration
-1. Build the project
+1. Generate language infrastructure by clicking on the _"Debug As"_ or _"Run As"_ toolbar icon and run _"Generate Language Infrastructure (hu.elte.txtuml.xtxtuml)"_ launch configuration
+1. Now all projects should build without a problem
 1. Start a guest Eclipse (_"Debug/Run"_ => _"Launch Runtime Eclipse"_ launch configuration)
 1. Import the desired txtUML projects (e.g. examples)
 1. Run models as Java applications or use the txtUML menu to export them
+
+Alternatively you can do a [full build in maven](https://github.com/ELTE-Soft/txtUML/wiki/Doing-a-Full-Build).
