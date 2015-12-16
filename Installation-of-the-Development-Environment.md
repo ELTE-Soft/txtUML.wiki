@@ -25,4 +25,4 @@ As of November 23, 2015
 1. Import the desired txtUML projects (e.g. examples)
 1. Run models as Java applications or use the txtUML menu to export them
 
-Alternatively you can do a [full build in maven](https://github.com/ELTE-Soft/txtUML/wiki/Doing-a-Full-Build).
+Alternatively you can do a [full build in maven](https://github.com/ELTE-Soft/txtUML/wiki/Doing-a-Full-Build) which will take care of all the steps done manually in Eclipse (setting target platform, generating all language infrastructure files and such).
