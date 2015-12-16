@@ -40,6 +40,8 @@ where [PROJECT_NAME] and [VERSION_NUMBER] must be replaced according to the actu
 >             </plugins>
 >     </build>
 
+* For the special example of how to configure Xtext code generation see _"hu.elte.txtuml.xtxtuml"_ project!
+
 * Register the project in the main build (parent) project's _"pom.xml"_
 
 >     <!-- the modules that shall be built together in one reactor -->
