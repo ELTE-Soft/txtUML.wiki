@@ -14,11 +14,13 @@ As of November 23, 2015
   * **"buildhelper"**
   * **"Tycho Configurator"** 
 1. Install **powermock-osgi** bundle from http://powermock-osgi.googlecode.com/svn/updateSite/1.5.6.0
-1. Import all the feature, plugin and test projects of txtUML into the workspace
+1. Check out repository and import all the feature, plugin and test projects of txtUML into the workspace
 1. Set Target Platform
   * Open **"mirrors.target"** _(faster)_ or **"release.target"** _(original)_ in project _"hu.elte.txtuml.target"_
   * Wait until all defined plugins are loaded
   * Click **"Set as Target Platform"** at the top right corner of the tab
-1. Start a guest Eclipse (_"!Debug/Run"_ => _"Launch runtime eclipse"_)
+1. Click on the **"Debug As"** or **"Run As"** toolbar icon and run **"Generate Language Infrastructure (hu.elte.txtuml.xtxtuml)"** launch configuration
+1. Build the project
+1. Start a guest Eclipse (_"!Debug/Run"_ => _"Launch Runtime Eclipse"_)
 1. Import the desired txtUML projects (e.g. examples)
 1. Run models as Java applications or use the txtUML menu to export them
