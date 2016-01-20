@@ -1,4 +1,4 @@
-As of November 23, 2015
+As of January 20, 2016
 
 1. Download **"Eclipse Modeling Tools"** (Eclipse 4.5.1 Mars).
     * http://www.eclipse.org/mars/
