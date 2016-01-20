@@ -5,15 +5,12 @@ As of November 23, 2015
 1. Install required Eclipse plugins (_"Help"_ => _"Install new software"_)
   * **"m2e - Maven Integration for Eclipse"**
   * **"Xtext Complete SDK"**
-  * **"Papyrus UML"**
 1. After restarting Eclipse Check for Updates (_"Help"_ => _"Check for Updates"_)
   * You may need to enable some extra update sites (e.g. because of Xtext)
   * Update and Restart
-1. Install **"Papyrus Moka Model Execution Tool"** (_"Help"_ => _"Install Papyrus Additional Components"_)
 1. In _"Window/Preferences/Maven/Discovery/Open catalog"_ get
   * **"buildhelper"**
   * **"Tycho Configurator"** 
-1. Install **powermock-osgi** bundle from http://powermock-osgi.googlecode.com/svn/updateSite/1.5.6.0
 1. Check out repository and import all the feature, plugin and test projects of txtUML into the workspace
 1. Set Target Platform
   * Open **"mirrors.target"** _(faster)_ or **"release.target"** _(original)_ in project _"hu.elte.txtuml.target"_
