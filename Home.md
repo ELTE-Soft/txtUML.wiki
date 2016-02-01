@@ -9,3 +9,4 @@ See the user documentation and installation at http://txtuml.inf.elte.hu
 
 ### JtxtUML
 - [Currently supported and planned validations](Validation)
+- [Action code level validation](ActionCodeValidation)
