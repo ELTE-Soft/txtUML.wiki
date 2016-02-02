@@ -12,7 +12,7 @@
 | ------------ | ---------- | ------------- |
 | For-each loops | allow, declare iterators for containers ||
 | do-while loops | allow ||
-| switch-case | allow for ints ||
+| switch-case | allow for ints, but only if there is a `break` at the end of each case ||
 | exception handling | disallow ||
 
 | Java instructions | Suggestion | Team decision |
