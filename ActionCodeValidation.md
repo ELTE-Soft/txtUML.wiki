@@ -1,28 +1,30 @@
-| Java type | Suggestion | Team decision |
-| ------------ | ---------- | ------------- |
-| Parameterized types | allow ||
+With notes on model export status.
 
-| Java expression | Suggestion | Team decision |
-| ------------ | ---------- | ------------- |
-| Bit operation on integer | disallow | disallow |
-| Arrays | disallow, use containers instead ||
-| Lambda expressions | disallow ||
+| Java type | Suggestion | Team decision | Notes |
+| ------------ | ---------- | ------------- | --- |
+| Parameterized types | allow |||
 
-| Java control structure | Suggestion | Team decision |
-| ------------ | ---------- | ------------- |
-| For-each loops | allow, declare iterators for containers ||
-| do-while loops | allow ||
+| Java expression | Suggestion | Team decision | Notes |
+| ------------ | ---------- | ------------- | --- |
+| Bit operation on integer | disallow | disallow ||
+| Arrays | disallow, use containers instead || it seems there are no multiplicity for variables |
+| Lambda expressions | disallow || UML and lambdas? |
+
+| Java control structure | Suggestion | Team decision | Notes |
+| ------------ | ---------- | ------------- | --- |
+| For-each loops | allow, declare iterators for containers || Needs containers |
+| do-while loops | allow || done |
 | switch-case | allow for ints, but only if there is a `break` at the end of each case ||
-| exception handling | disallow ||
+| exception handling | disallow |||
 
-| Java instructions | Suggestion | Team decision |
-| ------------ | ---------- | ------------- |
-| standard logging (`System.out.println()`...) | ? ||
-| constructor invocation (`this(...)`) | allow ||
-| super ctor invocation (`super(...)`) | allow ||
-| early `return` | allow ||
-| `break` | only in switch-case ||
-| `continue` | disallow ||
-| statement labels | disallow ||
+| Java instructions | Suggestion | Team decision | Notes |
+| ------------ | ---------- | ------------- | --- |
+| standard logging (`System.out.println()`...) | ? |||
+| constructor invocation (`this(...)`) | allow || done |
+| super ctor invocation (`super(...)`) | allow || done |
+| early `return` | allow || done |
+| `break` | only in switch-case || no actual elements generated |
+| `continue` | disallow |||
+| statement labels | disallow |||
 
 Unexpected things?
