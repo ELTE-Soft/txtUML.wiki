@@ -23,8 +23,6 @@ With notes on model export status.
 | constructor invocation (`this(...)`) | allow || done |
 | super ctor invocation (`super(...)`) | allow || done |
 | early `return` | allow || done |
-| `break` | only in switch-case || no actual elements generated |
-| `continue` | disallow |||
-| statement labels | disallow |||
+| `break`, `continue`, statement labels | disallow  |||
 
 Unexpected things?
