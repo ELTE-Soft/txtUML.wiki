@@ -20,5 +20,9 @@
 | standard logging (`System.out.println()`...) | ? ||
 | constructor invocation (`this(...)`) | allow ||
 | super ctor invocation (`super(...)`) | allow ||
+| early `return` | allow ||
+| `break` | only in switch-case ||
+| `continue` | disallow ||
+| statement labels | disallow ||
 
 Unexpected things?
