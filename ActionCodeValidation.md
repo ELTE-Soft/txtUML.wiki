@@ -18,3 +18,5 @@
 | Java instructions | Suggestion | Team decision |
 | ------------ | ---------- | ------------- |
 | standard logging (`System.out.println()`...) | ? ||
+
+Unexpected things?
