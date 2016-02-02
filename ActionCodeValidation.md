@@ -14,7 +14,7 @@ With notes on model export status.
 | ------------ | ---------- | ------------- | --- |
 | For-each loops | allow, declare iterators for containers || Needs containers |
 | do-while loops | allow || done |
-| switch-case | allow for ints, but only if there is a `break` at the end of each case ||
+| switch-case | disallow |||
 | exception handling | disallow |||
 
 | Java instructions | Suggestion | Team decision | Notes |
