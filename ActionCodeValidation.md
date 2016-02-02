@@ -18,5 +18,7 @@
 | Java instructions | Suggestion | Team decision |
 | ------------ | ---------- | ------------- |
 | standard logging (`System.out.println()`...) | ? ||
+| constructor invocation (`this(...)`) | allow ||
+| super ctor invocation (`super(...)`) | allow ||
 
 Unexpected things?
