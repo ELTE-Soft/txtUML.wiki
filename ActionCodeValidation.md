@@ -24,5 +24,8 @@ With notes on model export status.
 | super ctor invocation (`super(...)`) | allow || done |
 | early `return` | allow || done |
 | `break`, `continue`, statement labels | disallow  |||
+| local type declaration | disallow |||
+| assertions | disallow || couldn't behave like in Java |
+| synchronization | disallow |||
 
 Unexpected things?
