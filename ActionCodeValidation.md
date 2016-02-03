@@ -2,7 +2,7 @@ With notes on model export status.
 
 | Java type | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
-| Parameterized types | allow || Needed for containers |
+| Parameterized types | allow || done |
 
 | Java expression | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
