@@ -11,6 +11,8 @@ With notes on model export status.
 | Lambda expressions | disallow || UML and lambdas? |
 | Anonymous class declaration | disallow |||
 | Casts | allow || no code need to be generated, since the model is dynamically typed, right? |
+| Conditional expressions | allow || Needs an operation in `StdLib` |
+| `instanceof` expression | allow || HOW? |
 
 | Java control structure | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
