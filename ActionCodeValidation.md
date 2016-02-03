@@ -9,6 +9,7 @@ With notes on model export status.
 | Bit operation on integer | disallow | disallow ||
 | Arrays | disallow, use containers instead || it seems there are no multiplicity for variables |
 | Lambda expressions | disallow || UML and lambdas? |
+| Anonymous class declaration | disallow |||
 
 | Java control structure | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
