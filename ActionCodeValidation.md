@@ -10,6 +10,7 @@ With notes on model export status.
 | Arrays | disallow, use containers instead || it seems there are no multiplicity for variables |
 | Lambda expressions | disallow || UML and lambdas? |
 | Anonymous class declaration | disallow |||
+| Casts | allow || no code need to be generated, since the model is dynamically typed, right? |
 
 | Java control structure | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
