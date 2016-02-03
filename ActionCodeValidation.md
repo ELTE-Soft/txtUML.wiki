@@ -32,4 +32,6 @@ With notes on model export status.
 | assertions | disallow || couldn't behave like in Java |
 | synchronization | disallow |||
 
+The classes in API actions must be type literals.
+
 Unexpected things?
