@@ -12,7 +12,7 @@ With notes on model export status.
 | Anonymous class declaration | disallow | disallow  ||
 | Casts | disallow | disallow | no code need to be generated, since the model is dynamically typed, right? |
 | `instanceof` expression | disallow | disallow  | HOW? |
-| Conditional expressions | allow || Needs an operation in `StdLib` |
+| Conditional expressions | allow | disallow for now | Needs an operation in `StdLib` |
 
 | Java control structure | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
