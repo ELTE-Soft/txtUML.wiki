@@ -26,7 +26,7 @@ With notes on model export status.
 | ------------ | ---------- | ------------- | --- |
 | constructor invocation (`this(...)`) | allow || done |
 | super ctor invocation (`super(...)`) | allow || done |
-| early `return` | allow || done |
+| early `return` | allow | disallow for now | done |
 | `break`, `continue`, statement labels | disallow  |||
 | local type declaration | disallow |||
 | assertions | disallow || couldn't behave like in Java |
