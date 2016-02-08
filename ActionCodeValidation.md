@@ -24,7 +24,6 @@ With notes on model export status.
 
 | Java instructions | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
-| standard logging (`System.out.println()`...) | ? |||
 | constructor invocation (`this(...)`) | allow || done |
 | super ctor invocation (`super(...)`) | allow || done |
 | early `return` | allow || done |
