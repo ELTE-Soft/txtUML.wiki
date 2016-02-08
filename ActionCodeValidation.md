@@ -3,6 +3,7 @@ With notes on model export status.
 | Java type | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
 | Parameterized types | allow || done |
+| Any class that is not String, box, Object, is in API, is in model || disallow ||
 
 | Java expression | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
