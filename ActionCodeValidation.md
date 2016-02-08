@@ -30,7 +30,7 @@ With notes on model export status.
 | `break`, `continue`, statement labels | disallow  | disallow ||
 | local type declaration | disallow | disallow ||
 | assertions | disallow | allow but no model elements are generated | couldn't behave like in Java |
-| synchronization | disallow |||
+| synchronization | disallow | disallow ||
 
 The classes in API actions must be type literals.
 
