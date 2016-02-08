@@ -16,7 +16,7 @@ With notes on model export status.
 
 | Java control structure | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
-| For-each loops | allow, declare iterators for containers || Should work for txtUML Collection, transformed into ExpansionRegion |
+| For-each loops | allow, declare iterators for containers | allow | Should work for txtUML Collection, transformed into ExpansionRegion |
 | do-while loops | allow | allow | done |
 | switch-case | disallow | disallow ||
 | exception handling | disallow | disallow for now ||
