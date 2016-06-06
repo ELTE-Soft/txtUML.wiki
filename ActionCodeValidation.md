@@ -2,7 +2,7 @@ With notes on model export status.
 
 | Java type | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
-| Parameterized types | allow || done |
+| Parameterized types | disallow for now | disallow for now ||
 | Any class that is not String, box, Object, is in API, is in model || disallow ||
 | Object class || I cannot find a reason to use it | ? | Cannot be exported | 
 
