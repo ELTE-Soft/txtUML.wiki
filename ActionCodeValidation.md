@@ -4,6 +4,7 @@ With notes on model export status.
 | ------------ | ---------- | ------------- | --- |
 | Parameterized types | allow || done |
 | Any class that is not String, box, Object, is in API, is in model || disallow ||
+| Object class || I cannot find a reason to use it | ? | Cannot be exported | 
 
 | Java expression | Suggestion | Team decision | Notes |
 | ------------ | ---------- | ------------- | --- |
@@ -11,8 +12,8 @@ With notes on model export status.
 | Arrays | disallow, use containers instead | disallow  | it seems there are no multiplicity for variables |
 | Lambda expressions | disallow | disallow  | UML and lambdas? |
 | Anonymous class declaration | disallow | disallow  ||
-| Casts | disallow | disallow | no code need to be generated, since the model is dynamically typed, right? |
-| `instanceof` expression | disallow | disallow  | HOW? |
+| Casts | disallow | disallow | `ReclassifyObjectAction` probably has different semantics |
+| `instanceof` expression | disallow | disallow  | Could be exported with ` ReadIsClassifiedObjectAction`, but only for Model classes |
 | Conditional expressions | allow | disallow for now | Needs an operation in `StdLib` |
 
 | Java control structure | Suggestion | Team decision | Notes |
@@ -26,12 +27,10 @@ With notes on model export status.
 | ------------ | ---------- | ------------- | --- |
 | constructor invocation (`this(...)`) | allow || done |
 | super ctor invocation (`super(...)`) | allow || done |
-| early `return` | allow | disallow for now | done |
+| early `return` | allow | disallow for now | cannot be implemented correctly (no forking in structured activity nodes) |
 | `break`, `continue`, statement labels | disallow  | disallow ||
 | local type declaration | disallow | disallow ||
 | assertions | disallow | allow but no model elements are generated | couldn't behave like in Java |
 | synchronization | disallow | disallow ||
 
 The classes in API actions must be type literals.
-
-Unexpected things?
