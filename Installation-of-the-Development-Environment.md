@@ -2,8 +2,8 @@ As of March 09, 2016
 
 1. Download **"Eclipse Modeling Tools"** (Eclipse 4.5.2 Mars).
     * http://www.eclipse.org/mars/
-1. Install required Eclipse plugins (_"Help"_ => _"Install new software"_)
-  * **"m2e - Maven Integration for Eclipse"**
+1. Install required Eclipse plugins (_"Help"_ => _"Install new software"_, use the update site _Mars - http://download.eclipse.org/releases/mars_)
+  * **"m2e - Maven Integration for Eclipse"** (version 1.6.x)
   * **"Xtext Complete SDK"**
 1. After restarting Eclipse Check for Updates (_"Help"_ => _"Check for Updates"_)
   * You may need to enable some extra update sites (e.g. because of Xtext)
