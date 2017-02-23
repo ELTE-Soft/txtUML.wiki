@@ -11,7 +11,7 @@ As of March 09, 2016
 1. In _"Window/Preferences/Maven/Discovery/Open catalog"_ get
   * **"buildhelper"**
   * **"Tycho Configurator"** 
-1. Check out repository and import all the feature, plugin and test projects of txtUML into the workspace
+1. Clone the repository, check out the brach you want to work on and import all the feature, plugin and test projects of txtUML into the workspace
 1. Set Target Platform
   * Open **"mirrors.target"** _(faster)_ or **"release.target"** _(original)_ in project _"hu.elte.txtuml.target"_
   * Wait until all defined plugins are loaded
