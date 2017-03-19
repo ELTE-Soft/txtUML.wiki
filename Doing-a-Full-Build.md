@@ -12,7 +12,7 @@ Our **build related projects** are in the _"releng"_ folder, where
   * _"release"_: use the original update sites when releasing
 * _"hu.elte.txtuml.updatesite"_ where a complete, p2 Eclipse update site will be generated
 
-In order to do a **full build** using mirrors and running all unit tests
+In order to do a **full build** using mirrors and running unit- and integration tests
 
     cd [...]/releng/hu.elte.txtuml.parent
     mvn clean verify
