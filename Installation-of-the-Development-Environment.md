@@ -9,8 +9,8 @@ As of April 24, 2017.
     * You may need to enable some extra update sites (e.g. because of Xtext)
     * Update and Restart
 1. In _Window_ > _Preferences_ > _Maven_ > _Discovery_ > _Open catalog_ get
-    * **"buildhelper"**
-    * **"Tycho Configurator"** 
+    * **buildhelper**
+    * **Tycho Configurator** 
 1. Clone the repository, check out the branch you want to work on and import all the feature, plugin and test projects of txtUML into the workspace
 1. Set Target Platform
     * Open **mirrors.target** _(faster)_ or **release.target** _(original)_ in project _hu.elte.txtuml.target_
